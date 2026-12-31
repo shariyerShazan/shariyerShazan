@@ -29,17 +29,17 @@
 
 
 
-
 ## 🚀 About Me
 
-**Lead Software & DevOps Engineer** specializing in **backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps** — taking complex products from system design and code all the way to the **Apple App Store, Google Play Store, and production cloud**.
+**Lead Software & DevOps Engineer** specializing in **backend systems, full-stack ecosystems, cloud architecture, and AWS/Kubernetes DevOps** — taking complex products from system design and code all the way to **published apps on the Google Play Store & Apple App Store** and **production AWS cloud**.
 
 * **Core Contributor to NestJS** — authored bug fixes and regression tests with **3 pull requests merged into `nestjs/nest` (`master`)**.
-* **Full-Stack & Mobile Engineering:** Build end-to-end production platforms with **TypeScript, Node.js, NestJS, Next.js, React, Three.js, and React Native (Expo)**, including **Stripe Connect** and **RevenueCat (Apple IAP & Google Play Billing)** monetization.
+* **Published Mobile & Full-Stack Engineering:** Built and published cross-platform production apps on the **Google Play Store & Apple App Store** using **TypeScript, Node.js, NestJS, Next.js, React, Three.js, and React Native (Expo)**, with **Stripe Connect** and **RevenueCat (Apple IAP & Google Play Billing)** monetization.
 * **Distributed Backend & Real-Time Systems:** Design high-throughput architectures using **PostgreSQL, MongoDB, Prisma, Redis, Apache Kafka, gRPC, GraphQL, REST, Socket.IO, and WebRTC (LiveKit)** — with RBAC, distributed caching, rate limiting, and database replication.
 * **AI Systems & AI-Native Engineering:** Build production AI features with **OpenAI (Vision, Voice & LLMs), Google Gemini, LangChain, and Model Context Protocol (MCP)**, while accelerating architecture and delivery through **AI-native engineering workflows (Claude, Gemini, Cursor)**.
 * **Cloud & DevOps (AWS + Kubernetes):** Architect, automate, and observe cloud-native infrastructure using **Terraform (IaC), Ansible, Kubernetes (AWS EKS & k3s), Helm, Docker, GitHub Actions, Jenkins, Nginx, Caddy, Prometheus, and Grafana** across **VPC, EC2, ECR, S3, Multi-AZ RDS, ElastiCache Redis, ALB, and IAM**.
 * 📄 **Resume:** [View My Resume](https://drive.google.com/file/d/1vq9T0M7qWBFi7xLagAcx9nojvnApvJyQ/view?usp=sharing)
+
 
 
 
@@ -55,10 +55,6 @@
 
 
 
-
-
-
-
 ## 💼 Experience
 
 ### **YouFresh LLC** *(Jun 2026 – Present · Remote, USA)*
@@ -67,10 +63,10 @@
 **Lead Software Engineer** *(Jun 2026 – Dec 2026)*
 
 - Leading end-to-end product engineering, cloud architecture, and DevOps operations for **Grovr: Health 360**, a multi-platform wellness ecosystem spanning **iOS, Android, Web/Admin Dashboard, Backend API, and AWS Cloud**.
+- Built, passed store compliance review, and published the cross-platform **React Native (Expo)** mobile app (**Grovr: Health 360**) on the **Google Play Store & Apple App Store**, featuring **Apple Health & Google Health Connect** sync, barcode/menu scanning, **RevenueCat** IAP subscriptions, and a **Next.js** admin dashboard with live feature-flag controls, RBAC, and analytics.
+- Architected a scalable **NestJS, PostgreSQL (Prisma), and Redis** backend featuring **Socket.IO** real-time messaging, **LiveKit (WebRTC)** video/audio consultations, **Stripe Connect** payouts, webhook-verified subscription lifecycle management, and **OpenAI Vision/Voice** meal analysis.
 - Engineered a two-tier AWS infrastructure with automated CI/CD via **GitHub Actions and Jenkins** — provisioning production with **Terraform** (**AWS EKS, VPC, ECR, Multi-AZ RDS, ElastiCache Redis, S3, IAM, ALB**) and staging/dev environments with **Ansible on EC2 (k3s, Helm, RDS, S3, Caddy)**.
 - Implemented full-stack observability, performance monitoring, and automated alerting using **Prometheus and Grafana**.
-- Architected a scalable **NestJS, PostgreSQL (Prisma), and Redis** backend featuring **Socket.IO** real-time messaging, **LiveKit (WebRTC)** video/audio consultations, **Stripe Connect** payouts, **RevenueCat** (Apple IAP & Google Play Billing) subscription verification, and **OpenAI Vision/Voice** meal analysis.
-- Built and shipped the cross-platform **React Native (Expo)** app to the **Apple App Store & Google Play Store** with **Apple Health & Google Health Connect** sync, barcode/menu scanning, and a **Next.js** admin dashboard with live feature-flag controls, RBAC, and analytics.
 
 ### **Softvence** *(Aug 2025 – Oct 2026)*
 
@@ -81,6 +77,8 @@
 - Implemented multi-role authentication (**RBAC**) and granular manager access control for owners, breeders, managers, and administrators.
 - Engineered end-to-end workflows for canine and litter registrations, breeder programs, PCR/Pedigree certificate processing, ownership transfers, and real-time notifications.
 - Built a dynamic **Stripe SaaS subscription engine** supporting admin-customizable membership tiers, automated recurring billing, and webhook-verified renewals.
+
+
 
 
 
